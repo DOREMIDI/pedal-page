@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy - DOREMiDi OTA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #333; }
+    h1 { border-bottom: 1px solid #eee; padding-bottom: 10px; }
+    h2 { margin-top: 30px; }
+    a { color: #0765b8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .tldr { background: #f6f8fa; border-left: 4px solid #0765b8; padding: 12px 16px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy for DOREMiDi OTA</h1>
+  <p><em>Last updated December 16, 2026</em></p>
+  <p>This policy covers DOREMiDi OTA for iOS, provided by Shenzhen Huashi Technology Co., Ltd.</p>
+  <p class="tldr">No account is required. The app uses Bluetooth to communicate with compatible devices. Checking for updates or downloading firmware from DOREMiDi requires an internet connection.</p>
+
+  <h2>1. Bluetooth access</h2>
+  <p>The app uses Bluetooth to find nearby devices and display their names, identifiers, signal strength and available services. When you connect, it reads device information such as the product model and firmware version. You can change the Bluetooth name on supported models and transfer firmware directly to the device.</p>
+  <p>Nearby users may see the Bluetooth name your device broadcasts. Avoid using personal information in that name.</p>
+  <p>To revoke access, open Settings &gt; Privacy &amp; Security &gt; Bluetooth on your iPhone or iPad and turn off access for DOREMiDi OTA. The app cannot connect to devices while access is off.</p>
+
+  <h2>2. Online firmware requests</h2>
+  <p>When you check for updates, the app sends an HTTPS request to www.doremidi.club. The request includes a model identifier so the server can return the correct firmware list. If the device does not report a model, the app may derive this identifier from all or part of its Bluetooth name. A download request also includes the firmware file name.</p>
+  <p>The server and its hosting provider receive your IP address, the requested URL and standard HTTP headers to deliver the files. These details may be retained in server access logs. To avoid online firmware requests, skip the version check and select a local firmware file instead.</p>
+
+  <h2>3. Local files and settings</h2>
+  <p>The app saves scan preferences and downloaded or imported firmware files on your iPhone or iPad. It reads files you select through the system file picker. It does not upload those files to the firmware server.</p>
+  <p>Deleting the app removes its local data. Original files stored elsewhere, settings saved on the Bluetooth device and server logs are unaffected. You can change a device name again by reconnecting to a supported device.</p>
+
+  <h2>4. Diagnostics and third parties</h2>
+  <p>The app may write device names, Bluetooth identifiers, communication details and firmware request URLs to local diagnostic logs. The app does not include advertising or tracking SDKs. Online firmware requests are processed by DOREMiDi and its hosting provider.</p>
+
+  <h2>5. Privacy questions and deletion requests</h2>
+  <p>To ask about retained request data or request deletion, contact DOREMiDi through our <a href="https://www.doremidi.cn/">official website</a>. Please mention DOREMiDi OTA and the approximate date of the request so we can identify the relevant records.</p>
+  <p>We will post changes to this policy on this page and update the date above.</p>
+</main>
+</body>
+</html>
